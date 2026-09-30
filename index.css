@@ -1,0 +1,322 @@
+body {
+    background-color: #0b0f19;
+    color: #fff;
+    min-height: 100vh;
+    margin: 0;
+    position: relative;
+    /*Bu, öğenin diğer öğelerle olan ilişkisini korurken, belirli bir konuma yerleştirilmesini sağlar. */
+    overflow-x: hidden;
+    /*saga sola kaydırmayı engeller*/
+}
+
+.neon-shape {
+    position: fixed;
+    /*ekran kaymaması için*/
+    border-radius: 50%;
+    filter: blur(90px);
+    z-index: -1;
+    opacity: 0.6;
+    animation: dolas 15s infinite alternate ease-in-out;
+    /*animasyona baglıyot*/
+}
+
+.shape-1 {
+    width: 400px;
+    height: 400px;
+    background-color: #ff007f;
+    top: -100px;
+    left: -100px;
+}
+
+.shape-2 {
+    width: 500px;
+    height: 500px;
+    background-color: #00f0ff;
+    bottom: -150px;
+    right: -100px;
+    animation-delay: -5s;
+}
+
+.shape-3 {
+    width: 300px;
+    height: 300px;
+    background-color: #7b00ff;
+    top: 40%;
+    left: 40%;
+    animation-delay: -10s;
+    /*animasyonun gecikmesini sağlar*/
+}
+
+@keyframes dolas {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    33% {
+        transform: translate(200px, -150px) scale(1.2);
+    }
+
+    66% {
+        transform: translate(-20px, 20px) scale(0.8);
+    }
+
+    100% {
+        transform: translate(-20px, 20px) scale(0.8);
+    }
+}
+
+
+
+
+
+
+.form-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    margin: 40px auto;
+
+    /*Buzlu Cam Efekti */
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+
+#form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#searchInput {
+    width: 75%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin: 5px auto;
+    text-align: center;
+}
+
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#searchButton,
+#clearButton {
+    padding: 5px 10px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00008B;
+    box-shadow: #fff 0px 0px 5px;
+    color: white;
+    cursor: pointer;
+    /*cursor pointer özelliği, fare imlecinin bir öğe üzerinde olduğunda değişmesini sağlar ve kullanıcıya bu öğenin tıklanabilir olduğunu gösterir. */
+}
+
+body {
+    background-color: #0b0f19;
+    color: #fff;
+    min-height: 100vh;
+    margin: 0;
+    position: relative;
+    /*Bu, öğenin diğer öğelerle olan ilişkisini korurken, belirli bir konuma yerleştirilmesini sağlar. */
+    overflow-x: hidden;
+    /*saga sola kaydırmayı engeller*/
+}
+
+.neon-shape {
+    position: fixed;
+    /*ekran kaymaması için*/
+    border-radius: 50%;
+    filter: blur(90px);
+    z-index: -1;
+    opacity: 0.6;
+    animation: dolas 15s infinite alternate ease-in-out;
+    /*animasyona baglıyot*/
+}
+
+.shape-1 {
+    width: 400px;
+    height: 400px;
+    background-color: #1b0c9d;
+    top: -100px;
+    left: -100px;
+}
+
+.shape-2 {
+    width: 500px;
+    height: 500px;
+    background-color: #00f0ff;
+    bottom: -150px;
+    right: -100px;
+    animation-delay: -5s;
+}
+
+.shape-3 {
+    width: 300px;
+    height: 300px;
+    background-color: #566bd8;
+    top: 40%;
+    left: 40%;
+    animation-delay: -10s;
+    /*animasyonun gecikmesini sağlar*/
+}
+
+/*figuranların süzülme animasyonu*/
+@keyframes dolas {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    33% {
+        transform: translate(200px, -150px) scale(1.2);
+    }
+
+    66% {
+        transform: translate(-150px, 200px) scale(0.8);
+    }
+
+    100% {
+        transform: translate(-150px, 200px) scale(1.1);
+    }
+}
+
+
+
+
+
+
+.form-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    margin: 40px auto;
+
+    /*Buzlu Cam Efekti */
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+
+#form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#searchInput {
+    width: 75%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin: 5px auto;
+    text-align: center;
+}
+
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#searchButton,
+#clearButton {
+    padding: 5px 10px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00008B;
+    box-shadow: #fff 0px 0px 5px;
+    color: white;
+    cursor: pointer;
+    /*cursor pointer özelliği, fare imlecinin bir öğe üzerinde olduğunda değişmesini sağlar ve kullanıcıya bu öğenin tıklanabilir olduğunu gösterir. */
+}
+
+.image-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /*soldan saga daha doğal dizilir*/
+    margin-top: 40px;
+    gap: 15px;
+    /*öğelerin (elementlerin) arasındaki mesafeyi ayarlamak*/
+    padding: 20px;
+}
+
+.image-wrapper img {
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    object-fit: cover;
+    /*fotografın kırpılmaması saglar*/
+    transition: all 0.4s ease;
+}
+
+.image-wrapper img:hover {
+    transform: scale(1.05) translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 4, 255, 0.741);
+    cursor: pointer;
+
+}
+
+.lightbox {
+    display: none;
+    /*Başlangıcta Görünmez olacak JS açacagız*/
+    position: fixed;
+    /*ekranı sabit kalmasını yarıyor*/
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    z-index: 999;
+    /*herşeyin üstünde görünmesini saglar*/
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 240, 255, 0.6);
+}
+
+.close-btn {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-size: 50px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    color: #ff007f;
+    transform: scale(1.2);
+}
+
+.Taha {
+  font-family: "Noto Serif Armenian", serif;
+  font-optical-sizing: auto;
+  font-weight: 700; 
+  font-style: normal;
+}

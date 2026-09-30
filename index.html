@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotoğraf Arama Motoru</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="../image/Enderun-Açık.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Armenian:wght@100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- LIGHTBOX (Tam ekran Resim Açma) Bölümü -->
+    <div id="lightbox" class="lightbox">
+        <span id="closeBtn" class="close-btn">&times;</span>
+        <img id="lightbox-img" src="" alt="Tam Ekran Resim">
+    </div>
+    <div class="neon-shape shape-1"></div>
+    <div class="neon-shape shape-2"></div>
+    <div class="neon-shape shape-3"></div>
+    <div class="ARKA">
+        <div class="form-wrapper">
+            <div style="display: flex; justify-content: center; align-items: center; gap: 15px; margin-bottom: 20px; "
+                class="Taha">
+                <img src="../image/Enderun-Açık.jpg" alt="logo" width="50" height="50" style="border-radius: 10px;">
+                <h1 style="color: white; margin: 0; font-size: 28px;">Fotoğraf Arama Motoru</h1>
+            </div>
+            <form id="form">
+                <input type="text" placeholder="Bir Resim Arayın..." id="searchInput">
+                <div class="button-wrapper">
+                    <button id="searchButton" type="submit">Ara</button>
+                    <button type="button" id="clearButton">Temizle</button>
+                </div>
+            </form>
+        </div>
+        <div class="image-wrapper"><!-- resimleri tutulacak bölüm -->
+
+        </div>
+    </div>
+
+    <script src="proje.js"></script>
+</body>
+
+</html>
